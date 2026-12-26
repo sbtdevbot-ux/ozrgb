@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OzRGB: tu teclado reacciona a League of Legends</title>
+<meta name="description" content="Programa gratis para Windows: tu teclado muestra la vida, el maná, las habilidades y lo que pasa en tu partida.">
+<meta property="og:title" content="OzRGB">
+<meta property="og:description" content="Tu teclado reacciona a League of Legends. Gratis para Windows.">
+<meta property="og:image" content="portada.jpg">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="ancho">
+  <div class="portada">
+    <div>
+      <h1>Tu teclado juega contigo</h1>
+      <p>OzRGB muestra en las luces tu vida, tu maná y tus habilidades mientras juegas League of Legends. También celebra cuando subes de nivel.</p>
+      <a class="descargar" id="descargar" href="#instalar">Descargar gratis para Windows</a>
+      <p class="nota" id="contador" aria-live="polite"></p>
+    </div>
+    <img src="gato.webp" width="900" height="900" alt="Gato con audífonos apoyado en un teclado con luces de colores">
+  </div>
+</header>
+
+<main class="ancho">
+  <div class="demo">
+    <div class="teclado" id="teclado" role="img" aria-label="Teclado de ejemplo con las luces del programa"></div>
+    <div class="mandos">
+      <button data-e="dano">Recibir daño</button>
+      <button data-e="nivel">Subir de nivel</button>
+      <button data-e="farmear">Farmear</button>
+      <button data-e="kill">Hacer una kill</button>
+      <button data-e="encontrada">Partida encontrada</button>
+    </div>
+    <p class="nota">Pruébalo aquí: aprieta un botón y mira el teclado. La vida va del 6 al =, el maná justo debajo y tus habilidades del 1 al 4.</p>
+  </div>
+
+  <section>
+    <h2>¿Funciona con mi teclado?</h2>
+    <table>
+      <thead><tr><th>Teclado</th><th>Cómo se conecta</th><th>Estado</th></tr></thead>
+      <tbody>
+        <tr><th>Royal Kludge RK61, versión con chip Sonix</th><td>Directo, por cable</td><td>Probado en partidas reales</td></tr>
+        <tr><th>Redragon con chip EVision o Sonix: varias versiones de K530, K550, K551, K552, K556 y K586</th><td>Directo, por cable</td><td>En pruebas</td></tr>
+        <tr><th>Razer, Logitech y SteelSeries</th><td>Con el programa de la marca abierto</td><td>En pruebas</td></tr>
+        <tr><th>Otras marcas compatibles con OpenRGB</th><td>Con OpenRGB abierto</td><td>En pruebas</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:18px">Dos teclados del mismo modelo pueden traer chips distintos. Si el tuyo no aparece, abre el programa, entra a Mi teclado y aprieta Copiar informe. Con ese texto se puede agregar.</p>
+  </section>
+
+  <section id="instalar">
+    <h2>Instalarlo toma un minuto</h2>
+    <ol>
+      <li>Conecta el teclado por cable. Con Bluetooth las luces no se pueden controlar.</li>
+      <li>Descarga y abre <strong>OzRGB.exe</strong>. Pregunta si quieres instalarlo en el PC.</li>
+      <li>Aprieta Probar luces. Si el teclado responde, abre LoL y juega.</li>
+    </ol>
+    <p>Windows puede avisar que no reconoce el programa, porque es nuevo y todavía no tiene firma digital. Ábrelo solo si lo bajaste desde esta página.</p>
+    <p class="nota" id="huella"></p>
+  </section>
+
+  <section>
+    <h2>Lo que conviene saber</h2>
+    <div class="pares">
+      <div><h3>¿Modifica el juego?</h3><p>No. Lee los datos de tu propia partida que LoL entrega en tu PC. No abre la memoria del juego, no aprieta teclas y no hace clics.</p></div>
+      <div><h3>¿Guarda mis datos?</h3><p>No envía nada a internet. Tus ajustes quedan en tu PC. Lo explica la <a href="privacidad.html">página de privacidad</a>.</p></div>
+      <div><h3>¿Cómo lo quito?</h3><p>Desde Configuración de Windows, en Aplicaciones, como cualquier programa. Al cerrarse, el teclado vuelve a sus luces de siempre.</p></div>
+      <div><h3>¿Funciona con Valorant?</h3><p>Todavía no. Por ahora reacciona solo a League of Legends.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="ancho">
+    <p>OzRGB isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+    <p>OzRGB tampoco está afiliado a Royal Kludge, Redragon, Razer, Logitech, SteelSeries ni OpenRGB. <a href="privacidad.html">Privacidad</a></p>
+  </div>
+</footer>
+<script src="pagina.js"></script>
+</body>
+</html>
